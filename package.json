@@ -1,39 +1,18 @@
-// {
-//   "name": "server",
-//   "version": "1.0.0",
-//   "main": "index.js",
-//   "scripts": {
-//     "dev": "nodemon index.js",
-//     "start": "node index.js"
-//   },
-//   "keywords": [],
-//   "author": "",
-//   "license": "ISC",
-//   "description": "",
-//   "dependencies": {
-//     "cors": "^2.8.5",
-//     "dotenv": "^17.2.3",
-//     "express": "^5.1.0",
-//     "socket.io": "^4.8.1"
-//   },
-//   "devDependencies": {
-//     "nodemon": "^3.1.10"
-//   }
-// }
-// server/package.json
 {
-  "name": "qura-meet-signaling",
+  "name": "server",
   "version": "1.0.0",
   "main": "index.js",
-  "type": "commonjs",
-  "engines": { "node": ">=18" },
   "scripts": {
+    "dev": "nodemon index.js",
     "start": "node index.js"
   },
   "dependencies": {
     "cors": "^2.8.5",
-    "dotenv": "^16.4.5",
-    "express": "^4.18.2",
-    "socket.io": "^4.7.5"
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
   }
 }
